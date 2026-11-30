@@ -1,0 +1,242 @@
+{
+  "products": [
+    {
+      "model": "SJ636X04JC",
+      "brand": "西门子",
+      "name": "西门子 12套全尺寸中式高度嵌入式洗碗机",
+      "category": "嵌入式洗碗机",
+      "price_cny": 5999,
+      "required_cutout_mm": {
+        "min_width": 600,
+        "max_width": 605,
+        "min_depth": 575,
+        "min_height": 780,
+        "max_height": 815
+      },
+      "utility_requirements": "水电严禁设置在机器正后方，须预留在相邻水槽柜内侧；电源为独立接地10A三孔插座（距隔板穿线孔≤1.2m）；冷水进水口需配4分或6分外丝角阀；排水管出口离地高度须保持在400-800mm之间防虹吸倒灌。",
+      "key_features": [
+        "775mm机身高度专为中式标准地柜量身定制",
+        "12套大容量中式碗篮可轻松容纳炒锅与汤锅",
+        "72℃高温强洗配合5D智能喷淋系统高效除菌去重油",
+        "强效余温烘干减少水汽残留",
+        "搭载AquaStop底盘防漏水安全保护系统"
+      ]
+    },
+    {
+      "model": "SC73M612TI",
+      "brand": "西门子",
+      "name": "西门子 8套紧凑型嵌入式洗碗机（消毒柜替位专款）",
+      "category": "嵌入式洗碗机",
+      "price_cny": 4699,
+      "required_cutout_mm": {
+        "min_width": 560,
+        "max_width": 568,
+        "min_depth": 550,
+        "min_height": 590,
+        "max_height": 600
+      },
+      "utility_requirements": "可直接替换老旧嵌入式消毒柜孔位；电源为10A三孔接地插座，进水需4分外丝冷水角阀，水电接口均需引至相邻橱柜内部；排水管接入下水口高度不得超过800mm。",
+      "key_features": [
+        "595mm紧凑机身高度，老房改造无损直替传统消毒柜",
+        "8套灵活碗篮结构满足2-4口之家日常洗净需求",
+        "70℃超净洗与1小时晶亮洗兼顾重油与高效省时",
+        "iQdrive无刷变频电机运行低噪稳定",
+        "内置三重微过滤系统与软水离子交换装置"
+      ]
+    },
+    {
+      "model": "SPV4HKX10C",
+      "brand": "博世",
+      "name": "博世 10套45cm窄身全嵌入式洗碗机",
+      "category": "嵌入式洗碗机",
+      "price_cny": 6499,
+      "required_cutout_mm": {
+        "min_width": 450,
+        "max_width": 455,
+        "min_depth": 550,
+        "min_height": 815,
+        "max_height": 875
+      },
+      "utility_requirements": "全嵌入式机型需由橱柜商定制45cm宽配套门板；水电严禁置于机身背部，须在相邻柜体预留独立10A接地三孔插座及4分外丝冷水角阀；排水口离地高度400-800mm，两侧柜板需保持垂直稳固便于侧面固定。",
+      "key_features": [
+        "45cm超窄机身宽度，专为小户型狭窄厨房台面设计",
+        "DuoPower上碗篮双喷臂无死角覆盖10套中式餐具",
+        "专利热交换温和烘干系统，精致保护高脚玻璃杯",
+        "InfoLight地面红色光束实时投射运行状态",
+        "全封闭AquaStop防漏水进水管及底盘监测"
+      ]
+    },
+    {
+      "model": "CS589ABS6W",
+      "brand": "西门子",
+      "name": "西门子 45L紧凑型嵌入式微蒸烤一体机",
+      "category": "微蒸烤一体机",
+      "price_cny": 7999,
+      "required_cutout_mm": {
+        "min_width": 560,
+        "max_width": 568,
+        "min_depth": 550,
+        "min_height": 450,
+        "max_height": 455
+      },
+      "utility_requirements": "额定功率2900W，必须预留独立16A带接地三孔插座及≥2.5平方毫米国标铜芯专线，严禁使用排插；插座设于邻柜或上下柜内侧；橱柜隔板后方须保留≥200cm²通风散热通道确保前后散热对流。",
+      "key_features": [
+        "455mm紧凑高度释放厨房空间，集变频微波/纯蒸/热风烤于一体",
+        "真空直喷大蒸汽技术快速升温锁住食材鲜味",
+        "3D热风循环系统实现腔体立体均匀上色",
+        "全不锈钢抗腐蚀内胆搭配智能除垢与蒸汽辅助清洁",
+        "支持微波+蒸汽/烧烤复合加速烹饪"
+      ]
+    },
+    {
+      "model": "CS656GBS2W",
+      "brand": "西门子",
+      "name": "西门子 71L全尺寸嵌入式蒸烤一体机（60cm标准高）",
+      "category": "嵌入式蒸烤箱",
+      "price_cny": 11999,
+      "required_cutout_mm": {
+        "min_width": 560,
+        "max_width": 568,
+        "min_depth": 550,
+        "min_height": 585,
+        "max_height": 595
+      },
+      "utility_requirements": "额定功率3600W，需独立16A接地插座或专用空气开关并配备4平方毫米铜芯专线，插座严禁位于机后；高柜背板需做掏空散热处理，上下通气散热截面积均须≥200cm²。",
+      "key_features": [
+        "71L旗舰级大容量支持四层同步烘焙与整鸡烤制",
+        "4D热风双向循环技术确保各层烤色高度一致",
+        "EcoClean Plus氧化陶瓷自清洁内壁在高温下自动分解油污",
+        "30℃-100℃精准控温纯蒸搭配三档蒸汽辅助嫩烤",
+        "全触控TFT彩屏内置多项自动烹饪大师菜谱"
+      ]
+    },
+    {
+      "model": "KIN86AF30C",
+      "brand": "博世",
+      "name": "博世 254L全嵌入式双循环变频无霜冰箱",
+      "category": "嵌入式冰箱",
+      "price_cny": 10999,
+      "required_cutout_mm": {
+        "min_width": 560,
+        "max_width": 568,
+        "min_depth": 550,
+        "min_height": 1775,
+        "max_height": 1780
+      },
+      "utility_requirements": "独立10A三孔接地插座须预留在高柜顶部上方或相邻柜体，严禁装于冰箱正后方；高柜底部踢脚线进风口及顶部出风口净截面积均必须≥200cm²，且背部须保持完整垂直散热风道。",
+      "key_features": [
+        "全隐藏式欧式剪刀铰链设计，外贴橱柜门板实现无缝一体美学",
+        "VitaFresh Plus维他保鲜抽屉精准调湿延长果蔬保鲜周期",
+        "冷藏与冷冻双循环独立蒸发器控温，彻底杜绝食材串味",
+        "全风冷无霜制冷系统免除手动除冰烦恼",
+        "支持SuperCooling速冷与SuperFreezing速冻锁鲜模式"
+      ]
+    }
+  ],
+  "spare_parts": [
+    {
+      "part_id": "SP-DW-001",
+      "part_name": "博西原装洗碗机专用软水盐 2kg",
+      "compatible_models": [
+        "SJ636X04JC",
+        "SC73M612TI",
+        "SPV4HKX10C"
+      ],
+      "related_error_codes": [],
+      "stock_count": 156,
+      "price_cny": 39
+    },
+    {
+      "part_id": "SP-DW-002",
+      "part_name": "原装洗碗机三重残渣过滤网组件（含微滤网与粗滤网）",
+      "compatible_models": [
+        "SJ636X04JC",
+        "SPV4HKX10C"
+      ],
+      "related_error_codes": [
+        "E24",
+        "E25"
+      ],
+      "stock_count": 42,
+      "price_cny": 168
+    },
+    {
+      "part_id": "SP-DW-003",
+      "part_name": "原装洗碗机进水电磁阀与AquaStop防漏水进水管总成",
+      "compatible_models": [
+        "SJ636X04JC",
+        "SC73M612TI",
+        "SPV4HKX10C"
+      ],
+      "related_error_codes": [
+        "E15",
+        "E19"
+      ],
+      "stock_count": 0,
+      "price_cny": 380
+    },
+    {
+      "part_id": "SP-DW-004",
+      "part_name": "原装洗涤剂分配器与热交换器排水电磁阀组件",
+      "compatible_models": [
+        "SJ636X04JC",
+        "SPV4HKX10C"
+      ],
+      "related_error_codes": [
+        "E19"
+      ],
+      "stock_count": 14,
+      "price_cny": 420
+    },
+    {
+      "part_id": "SP-OV-005",
+      "part_name": "博西原装微蒸烤一体机专用液体除垢剂 500ml",
+      "compatible_models": [
+        "CS589ABS6W",
+        "CS656GBS2W"
+      ],
+      "related_error_codes": [
+        "Calc",
+        "E5116"
+      ],
+      "stock_count": 89,
+      "price_cny": 98
+    },
+    {
+      "part_id": "SP-OV-006",
+      "part_name": "原装嵌入式微蒸烤抽拉式水箱总成（含磁性浮子与单向阀）",
+      "compatible_models": [
+        "CS589ABS6W"
+      ],
+      "related_error_codes": [
+        "E5116"
+      ],
+      "stock_count": 0,
+      "price_cny": 345
+    },
+    {
+      "part_id": "SP-DR-007",
+      "part_name": "博世热泵干衣机原装双层门框绒毛过滤器",
+      "compatible_models": [
+        "WQG242000W"
+      ],
+      "related_error_codes": [
+        "Care"
+      ],
+      "stock_count": 27,
+      "price_cny": 195
+    },
+    {
+      "part_id": "SP-DR-008",
+      "part_name": "博世热泵干衣机专用冷凝器养护清洁剂（125ml×4瓶）",
+      "compatible_models": [
+        "WQG242000W"
+      ],
+      "related_error_codes": [
+        "Care"
+      ],
+      "stock_count": 63,
+      "price_cny": 158
+    }
+  ]
+}
