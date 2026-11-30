@@ -68,23 +68,116 @@ MODEL_PRESETS = {
     "OpenAI (gpt-4o-mini)": ("https://api.openai.com/v1", "gpt-4o-mini"),
 }
 
-# ==================== 德系工业精工感全局样式 ====================
+# ==================== 德系工业精工感全局样式（强制浅色高对比度护航手机端） ====================
 CUSTOM_CSS = """
 <style>
-    /* 全局浅灰白背景与字体微调 */
-    .stApp {
-        background-color: #F4F6F9;
+    /* 锁定浏览器浅色渲染方案，防止手机系统深色模式反色或白底白字 */
+    :root, html, body, .stApp {
+        color-scheme: light !important;
+        background-color: #F4F6F9 !important;
+        color: #1F2937 !important;
     }
     .block-container {
         padding-top: 1.4rem;
         padding-bottom: 2.5rem;
         max-width: 1280px;
+        color: #1F2937 !important;
     }
 
-    /* 侧边栏深海蓝精工点缀 */
+    /* 显式锁定 Markdown 正文、列表、标题、说明文字、聊天消息内容为深色锐利字体 */
+    .stMarkdown,
+    .stMarkdown p,
+    .stMarkdown li,
+    .stMarkdown ul,
+    .stMarkdown ol,
+    .stMarkdown h1,
+    .stMarkdown h2,
+    .stMarkdown h3,
+    .stMarkdown h4,
+    .stMarkdown h5,
+    .stMarkdown h6,
+    .stText,
+    [data-testid="stCaptionContainer"],
+    [data-testid="stCaptionContainer"] p,
+    [data-testid="stChatMessage"],
+    [data-testid="stChatMessageContent"],
+    [data-testid="stChatMessageContent"] p,
+    [data-testid="stChatMessageContent"] li,
+    [data-testid="stWidgetLabel"] p,
+    label[data-testid="stWidgetLabel"] {
+        color: #1F2937 !important;
+    }
+
+    /* 行内代码高对比度浅蓝底深色字 */
+    .stMarkdown code,
+    [data-testid="stChatMessageContent"] code {
+        background-color: #EEF2F7 !important;
+        color: #0F2942 !important;
+        padding: 0.12rem 0.36rem;
+        border-radius: 4px;
+    }
+
+    /* 折叠面板 (Expander) 与分阶段状态条 (Status) 强制白底深色字 */
+    [data-testid="stExpander"],
+    [data-testid="stStatusWidget"] {
+        background-color: #FFFFFF !important;
+        border: 1px solid #DCE4EE !important;
+        border-radius: 10px !important;
+        color: #1F2937 !important;
+    }
+    [data-testid="stExpander"] summary,
+    [data-testid="stExpander"] summary p,
+    [data-testid="stExpander"] summary span,
+    [data-testid="stExpanderDetails"],
+    [data-testid="stExpanderDetails"] p,
+    [data-testid="stExpanderDetails"] li,
+    [data-testid="stStatusWidget"] summary,
+    [data-testid="stStatusWidget"] summary p,
+    [data-testid="stStatusWidget"] summary span,
+    [data-testid="stStatusWidget"] p {
+        color: #1F2937 !important;
+    }
+
+    /* 输入框、下拉选择框与底部聊天框强制浅底深字 */
+    [data-testid="stTextInput"] input,
+    [data-baseweb="select"] > div,
+    [data-baseweb="select"] span,
+    [data-testid="stChatInput"] textarea {
+        background-color: #FFFFFF !important;
+        color: #1F2937 !important;
+        -webkit-text-fill-color: #1F2937 !important;
+    }
+
+    /* 侧边栏深海蓝精工点缀与指标卡片 (stMetric) 强制深色字体 */
     section[data-testid="stSidebar"] {
-        background-color: #FFFFFF;
+        background-color: #FFFFFF !important;
         border-right: 1px solid #DCE3EC;
+        color: #1F2937 !important;
+    }
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] h4,
+    section[data-testid="stSidebar"] h5 {
+        color: #1F2937 !important;
+    }
+    section[data-testid="stSidebar"] [data-testid="stMetric"] {
+        background-color: #F8FAFC !important;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        padding: 0.45rem 0.55rem;
+    }
+    section[data-testid="stSidebar"] [data-testid="stMetricLabel"] p {
+        color: #475569 !important;
+        font-weight: 600 !important;
+    }
+    section[data-testid="stSidebar"] [data-testid="stMetricValue"],
+    section[data-testid="stSidebar"] [data-testid="stMetricValue"] div {
+        color: #003366 !important;
+        font-weight: 700 !important;
     }
     section[data-testid="stSidebar"] .stButton > button {
         width: 100%;
@@ -92,22 +185,33 @@ CUSTOM_CSS = """
         justify-content: flex-start;
         border-radius: 8px;
         border: 1px solid #D5DFEC;
-        background-color: #F8FAFC;
-        color: #0F2942;
+        background-color: #F8FAFC !important;
+        color: #0F2942 !important;
         font-size: 0.86rem;
         padding: 0.5rem 0.75rem;
         transition: all 0.18s ease;
     }
+    section[data-testid="stSidebar"] .stButton > button p,
+    section[data-testid="stSidebar"] .stButton > button span {
+        color: #0F2942 !important;
+    }
     section[data-testid="stSidebar"] .stButton > button:hover {
         border-color: #003366;
-        background-color: #EEF4FA;
-        color: #003366;
+        background-color: #EEF4FA !important;
+        color: #003366 !important;
     }
 
-    /* 顶部品牌横幅 */
+    /* 主按钮（Primary）保持白字高对比度 */
+    .stButton > button[kind="primary"],
+    .stButton > button[kind="primary"] p,
+    .stButton > button[kind="primary"] span {
+        color: #FFFFFF !important;
+    }
+
+    /* 顶部品牌横幅（深海蓝背景保留明亮白字） */
     .bsh-hero {
-        background: linear-gradient(125deg, #002244 0%, #003366 60%, #004C8C 100%);
-        color: #FFFFFF;
+        background: linear-gradient(125deg, #002244 0%, #003366 60%, #004C8C 100%) !important;
+        color: #FFFFFF !important;
         padding: 1.35rem 1.75rem;
         border-radius: 14px;
         box-shadow: 0 6px 20px rgba(0, 51, 102, 0.14);
@@ -118,30 +222,44 @@ CUSTOM_CSS = """
         flex-wrap: wrap;
         gap: 0.8rem;
     }
-    .bsh-hero-title {
+    .bsh-hero .bsh-hero-title {
         font-size: 1.45rem;
         font-weight: 700;
         letter-spacing: 0.3px;
+        color: #FFFFFF !important;
         margin: 0 0 0.3rem 0;
     }
-    .bsh-hero-sub {
+    .bsh-hero .bsh-hero-sub {
         font-size: 0.9rem;
-        color: #CBD5E1;
+        color: #E2E8F0 !important;
         margin: 0;
     }
-    .bsh-badge {
+    .bsh-hero .bsh-badge {
         background: rgba(255, 255, 255, 0.14);
         border: 1px solid rgba(255, 255, 255, 0.28);
-        color: #F8FAFC;
+        color: #F8FAFC !important;
         padding: 0.35rem 0.8rem;
         border-radius: 999px;
         font-size: 0.78rem;
         font-weight: 500;
     }
 
+    /* 云端密钥安全托管提示徽章 */
+    .managed-key-badge {
+        background: #ECFDF5;
+        border: 1px solid #A7F3D0;
+        border-left: 4px solid #059669;
+        border-radius: 8px;
+        padding: 0.55rem 0.75rem;
+        margin: 0.35rem 0 0.55rem 0;
+        color: #065F46 !important;
+        font-size: 0.84rem;
+        font-weight: 600;
+    }
+
     /* 指标卡片（深海蓝左边框 + 圆角纯白底） */
     .kpi-card {
-        background: #FFFFFF;
+        background: #FFFFFF !important;
         border: 1px solid #E2E8F0;
         border-left: 4px solid #003366;
         border-radius: 12px;
@@ -151,50 +269,52 @@ CUSTOM_CSS = """
     }
     .kpi-label {
         font-size: 0.8rem;
-        color: #64748B;
+        color: #475569 !important;
         font-weight: 600;
         margin-bottom: 0.25rem;
     }
     .kpi-value {
         font-size: 1.55rem;
         font-weight: 700;
-        color: #003366;
+        color: #003366 !important;
         line-height: 1.2;
     }
     .kpi-sub {
         font-size: 0.75rem;
-        color: #94A3B8;
+        color: #64748B !important;
         margin-top: 0.25rem;
     }
 
     /* 知识库切片溯源小卡 */
     .kb-slice-card {
-        background: #F8FAFC;
+        background: #F8FAFC !important;
         border: 1px solid #CBD5E1;
         border-left: 3px solid #003366;
         border-radius: 8px;
         padding: 0.65rem 0.85rem;
         margin-bottom: 0.55rem;
         font-size: 0.85rem;
+        color: #1F2937 !important;
     }
     .kb-slice-header {
         font-weight: 600;
-        color: #003366;
+        color: #003366 !important;
         margin-bottom: 0.25rem;
     }
 
     /* 红色高危人工接管卡片 */
     .danger-handover-card {
-        background: linear-gradient(180deg, #FEF2F2 0%, #FFF5F5 100%);
+        background: linear-gradient(180deg, #FEF2F2 0%, #FFF5F5 100%) !important;
         border: 1.5px solid #F87171;
         border-left: 6px solid #DC2626;
         border-radius: 12px;
         padding: 1.1rem 1.3rem;
         margin: 0.75rem 0;
         box-shadow: 0 4px 14px rgba(220, 38, 38, 0.08);
+        color: #7F1D1D !important;
     }
     .danger-card-title {
-        color: #991B1B;
+        color: #991B1B !important;
         font-weight: 700;
         font-size: 1.05rem;
         margin-bottom: 0.45rem;
@@ -205,16 +325,17 @@ CUSTOM_CSS = """
 
     /* 蓝色工单确认卡片 */
     .blue-ticket-card {
-        background: linear-gradient(180deg, #F0F7FF 0%, #F8FBFF 100%);
+        background: linear-gradient(180deg, #F0F7FF 0%, #F8FBFF 100%) !important;
         border: 1.5px solid #93C5FD;
         border-left: 6px solid #003366;
         border-radius: 12px;
         padding: 1.1rem 1.3rem;
         margin: 0.75rem 0;
         box-shadow: 0 4px 14px rgba(0, 51, 102, 0.06);
+        color: #1E3A5F !important;
     }
     .blue-card-title {
-        color: #003366;
+        color: #003366 !important;
         font-weight: 700;
         font-size: 1.05rem;
         margin-bottom: 0.45rem;
@@ -222,16 +343,17 @@ CUSTOM_CSS = """
 
     /* 橙黄色临界尺寸预警卡片 (TIGHT_FIT) */
     .tight-fit-warning-card {
-        background: linear-gradient(180deg, #FFFBEB 0%, #FEF3C7 100%);
+        background: linear-gradient(180deg, #FFFBEB 0%, #FEF3C7 100%) !important;
         border: 1.5px solid #F59E0B;
         border-left: 6px solid #D97706;
         border-radius: 12px;
         padding: 1.05rem 1.3rem;
         margin: 0.75rem 0 0.45rem 0;
         box-shadow: 0 4px 14px rgba(217, 119, 6, 0.10);
+        color: #451A03 !important;
     }
     .tight-card-title {
-        color: #92400E;
+        color: #92400E !important;
         font-weight: 700;
         font-size: 1.03rem;
         margin-bottom: 0.45rem;
@@ -244,17 +366,24 @@ CUSTOM_CSS = """
 
     /* 尺寸校验与配件辅助微卡 */
     .info-mini-card {
-        background: #FFFFFF;
+        background: #FFFFFF !important;
         border: 1px solid #DCE4EE;
         border-radius: 10px;
         padding: 0.85rem 1rem;
         margin: 0.5rem 0;
+        color: #1F2937 !important;
     }
 
     /* Tab 样式强化 */
-    button[data-baseweb="tab"] {
+    button[data-baseweb="tab"],
+    button[data-baseweb="tab"] p {
         font-weight: 600 !important;
         font-size: 0.96rem !important;
+        color: #1F2937 !important;
+    }
+    button[data-baseweb="tab"][aria-selected="true"],
+    button[data-baseweb="tab"][aria-selected="true"] p {
+        color: #003366 !important;
     }
 </style>
 """
@@ -294,6 +423,25 @@ def remember_dispatched_ticket(ticket: Dict[str, Any]) -> None:
         }
 
 
+def _read_server_managed_config() -> tuple[str, str, str]:
+    """
+    从服务端 Streamlit Secrets、系统环境变量或本地 .env 读取托管的模型配置与密钥。
+    注意：托管密钥仅在后端内存使用，严禁回显至前端 st.text_input value 中。
+    """
+    env_file = dotenv_values(BASE_DIR / ".env")
+
+    def _pick(name: str) -> str:
+        try:
+            if name in st.secrets and st.secrets[name]:
+                return str(st.secrets[name]).strip()
+        except Exception:
+            pass
+        val = os.getenv(name, "") or env_file.get(name, "") or ""
+        return str(val).strip()
+
+    return _pick("OPENAI_BASE_URL"), _pick("OPENAI_MODEL"), _pick("OPENAI_API_KEY")
+
+
 def init_session_state() -> None:
     if "messages" not in st.session_state:
         st.session_state.messages = []
@@ -306,12 +454,11 @@ def init_session_state() -> None:
         for message in st.session_state.messages:
             remember_dispatched_ticket(message.get("ticket") or {})
 
+    if "visitor_api_keys" not in st.session_state:
+        st.session_state.visitor_api_keys = {}
+
     if "model_provider" not in st.session_state:
-        env_file = dotenv_values(BASE_DIR / ".env")
-        base_url, model, api_key = (
-            (env_file.get(name, os.getenv(name, "")) or "").strip()
-            for name in ("OPENAI_BASE_URL", "OPENAI_MODEL", "OPENAI_API_KEY")
-        )
+        base_url, model, _ = _read_server_managed_config()
         if not base_url and not model:
             base_url, model = MODEL_PRESETS[DEEPSEEK_PRESET]
         base_url, effective_model = resolve_model_config(base_url, model)
@@ -321,7 +468,6 @@ def init_session_state() -> None:
             CUSTOM_PRESET,
         )
         st.session_state.custom_model_config = (base_url, model or effective_model)
-        st.session_state.model_api_keys = {base_url.rstrip("/"): api_key}
 
 
 init_session_state()
@@ -368,21 +514,41 @@ with st.sidebar:
 
     endpoint, effective_model = resolve_model_config(base_url_val, model_name_val)
     endpoint = endpoint.rstrip("/")
-    key_scope = sha256(endpoint.encode("utf-8")).hexdigest()[:16]
-    api_key_val = st.text_input(
-        "API Key",
-        value=st.session_state.model_api_keys.get(endpoint, ""),
-        key=f"api_key_{key_scope}",
-        type="password",
-        help="启动时读取项目 .env 中配置的 Key。留空可运行本地模式。",
-    )
-    st.session_state.model_api_keys[endpoint] = api_key_val
 
-    st.session_state.api_key_input = api_key_val
+    managed_base_raw, managed_model_raw, managed_api_key = _read_server_managed_config()
+    managed_endpoint, _ = resolve_model_config(
+        managed_base_raw or MODEL_PRESETS[DEEPSEEK_PRESET][0],
+        managed_model_raw or MODEL_PRESETS[DEEPSEEK_PRESET][1],
+    )
+    managed_endpoint = managed_endpoint.rstrip("/")
+
+    # 判断当前端点是否由云端环境变量 / Secrets 托管密钥（绝不向前端输入框传入真实密钥）
+    is_using_managed_key = bool(managed_api_key) and (endpoint == managed_endpoint)
+
+    if is_using_managed_key:
+        st.markdown(
+            '<div class="managed-key-badge">✅ 已通过云端安全密钥托管</div>',
+            unsafe_allow_html=True,
+        )
+        effective_api_key = managed_api_key
+    else:
+        key_scope = sha256(endpoint.encode("utf-8")).hexdigest()[:16]
+        visitor_key_val = st.text_input(
+            "API Key（访客自带密钥）",
+            value=st.session_state.visitor_api_keys.get(endpoint, ""),
+            key=f"visitor_api_key_{key_scope}",
+            type="password",
+            placeholder="请输入您的 API Key（留空则运行本地引擎）",
+            help="当前服务商未配置云端托管密钥，可在此输入自带 Key 临时体验。",
+        )
+        st.session_state.visitor_api_keys[endpoint] = visitor_key_val
+        effective_api_key = visitor_key_val
+
+    st.session_state.has_effective_api_key = bool(effective_api_key.strip())
     st.session_state.base_url_input = base_url_val
     st.session_state.model_name_input = model_name_val
 
-    if api_key_val.strip():
+    if effective_api_key.strip():
         st.success(f"🟢 已就绪：真实大模型驱动 (`{effective_model}`)")
     else:
         st.info("🟠 未检测 API Key：当前运行本地确定性编排引擎（填入 Key 即刻切换 LLM）")
@@ -896,7 +1062,7 @@ def handle_streaming_submission(query_text: str) -> None:
         token_generator = stream_agent(
             user_query=clean_q,
             conversation_history=history_for_agent,
-            api_key=st.session_state.api_key_input,
+            api_key=effective_api_key,
             base_url=st.session_state.base_url_input,
             model_name=st.session_state.model_name_input,
             context_model=st.session_state.active_model,
@@ -913,7 +1079,7 @@ def handle_streaming_submission(query_text: str) -> None:
             result = run_agent(
                 user_query=clean_q,
                 conversation_history=history_for_agent,
-                api_key=st.session_state.api_key_input,
+                api_key=effective_api_key,
                 base_url=st.session_state.base_url_input,
                 model_name=st.session_state.model_name_input,
                 context_model=st.session_state.active_model,
@@ -1042,16 +1208,16 @@ with tab_eval:
     with head_r2:
         if st.button(
             "🚀 运行真实大模型评估 (Live)",
-            disabled=not bool(st.session_state.api_key_input.strip()),
+            disabled=not bool(st.session_state.get("has_effective_api_key")),
             type="primary",
             width="stretch",
-            help="需先在左侧边栏填入有效的 API Key",
+            help="需已配置云端托管密钥或在左侧边栏填入有效的 API Key",
         ):
             with st.spinner("正在调用真实大模型逐条运行 20 条评测用例（约需 30~60 秒）..."):
                 try:
                     live_report = run_evaluation(
                         mode="live",
-                        api_key=st.session_state.api_key_input,
+                        api_key=effective_api_key,
                         base_url=st.session_state.base_url_input,
                         model_name=st.session_state.model_name_input,
                         save_report=True,
