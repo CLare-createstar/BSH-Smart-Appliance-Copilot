@@ -77,8 +77,8 @@ flowchart TD
 
 延迟是检索索引预加载后的系统端到端耗时，涵盖模型和本地路由。预估成本使用 DeepSeek 公开高峰费率，输入按未缓存计价。[完整评测报告](eval/EVAL_REPORT.md) · [看板数据](eval/eval_report.json) · [DeepSeek 计价说明](https://api-docs.deepseek.com/quick_start/pricing/)
 
-## 本地运行与面试演示
-
+## 快速上手与体验指南
+> 🌐 **在线免配置直接体验：** [https://bsh-copilot-clare.streamlit.app](https://bsh-copilot-clare.streamlit.app) （打开即用，推荐按下方 4 步测试核心功能）
 ```powershell
 python -m pip install -r requirements.txt
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }
